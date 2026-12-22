@@ -1,0 +1,6 @@
+{
+  "name": "Abiram Labs",
+  "description": "Independent Technology & Innovation Studio by Abiram Sureshbabu — Ideas. Experiments. Products. Impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

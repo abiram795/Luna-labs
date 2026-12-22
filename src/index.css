@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --secondary-background: #0A0A0A;
+  --card-background: #101010;
+  --primary-text: #FFFFFF;
+  --secondary-text: #A1A1AA;
+  --border: #262626;
+  --accent-red: #FF163D;
+  --secondary-red: #D90429;
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-background: #050505;
+  --color-secondary-background: #0A0A0A;
+  --color-card-background: #101010;
+  --color-primary-text: #FFFFFF;
+  --color-secondary-text: #A1A1AA;
+  --color-border: #262626;
+  --color-accent-red: #FF163D;
+  --color-secondary-red: #D90429;
+}
+
+@layer base {
+  html {
+    background-color: #050505;
+    color: #FFFFFF;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050505;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    color: #FFFFFF;
+    text-wrap: balance;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.lab-card-glow {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.lab-card-glow:hover {
+  border-color: rgba(255, 22, 61, 0.5);
+  box-shadow: 0 12px 30px -12px rgba(255, 22, 61, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
